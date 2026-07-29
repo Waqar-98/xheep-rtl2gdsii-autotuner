@@ -1,9 +1,4 @@
 # RTL to GDSII Flow for a RISC-V Application using OpenROAD
-
-**Author:** Syed Waqar Ul Haq — MSc. Information and Communication Technology
-**Supervisor:** Mr. Muhammad Sabih
-**Institution:** Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU), Technische Fakultät
-
 ---
 
 ## Table of Contents
@@ -285,6 +280,4 @@ The results confirm that:
 - Bergstra, J. et al., *Tree Parzen Estimator (Hyperopt)*, 2013, Rowland Institute at Harvard
 - Akiba, T. et al., *Optuna: TPE + CMA-ES*, 2019, Preferred Networks, Inc.
 
----
 
-*This README was compiled from the project presentation "RTL to GDSII flow for RISC-V Application using OpenROAD" (Syed Waqar Ul Haq, FAU Technische Fakultät).*
